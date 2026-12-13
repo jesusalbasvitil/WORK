@@ -14,7 +14,7 @@ Las condiciones ideales del rocín pasan por una zona con escasa inclinación (<
 
 ---
 
-# Resultado: solo parte del relato tiene respaldo [V1]
+## Resultado: solo parte del relato tiene respaldo [V1]
 
 Solo la dieta (arácnidos e insectos) y el papel del pastoreo ovino extensivo están respaldados por fuentes que he podido abrir. No he encontrado ninguna fuente para el radio de 107 m, la pendiente inferior al 10 %, el papel de las piedras como refugio con temperatura y humedad constantes, ni las funciones de excrementos y poda del ganado. Esas afirmaciones no deberías seguir usándolas sin fuente.
 
@@ -60,4 +60,5 @@ El único resultado de piedras y refugio que encontré trata de solífugos (ará
 ## Versión defendible del relato
 
 > El rocín (*Chersophilus duponti*) es una especie esteparia especialista que ocupa terrenos llanos con matorral bajo y cobertura no densa [MITECO; Pérez-Granados et al. 2017]. Su dieta está dominada por coleópteros, lepidópteros, julidos y ortópteros, con arañas entre las presas secundarias [Zurdo et al. 2024]. Los artrópodos del suelo son un factor relevante para su uso del espacio [Reverter et al. 2021]. El pastoreo ovino extensivo y tradicional mantiene la estructura de vegetación adecuada; su abandono favorece el crecimiento del matorral y perjudica a la especie [MITECO, Garza y Suárez 1988; Garza, Suárez y Tella].
+
 
