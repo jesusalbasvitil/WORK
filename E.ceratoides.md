@@ -16,7 +16,7 @@
 ## Script
 Se cita esta especie como propia de estepas frías y secas, que se extendió conforme esas condiciones se generalizaron[¹] y se quedaron arrinconadas conforme el clima cambió, con dudas de si no apareció de forma más reciente debido a la colonización árabe de Iberia. Dato dificil de mantener, debido a la identificación de varias especies endémicas de esta planta[²]. 
 
-Hay un apunte curioso sobre el hábitat que ocupa esta especie, referido a la población en Granada: 
+Hay un apunte curioso sobre el hábitat que ocupa esta especie, referido a la población de Granada: 
 
     ocupando mayoritariamente taludes de borde de campos agrícolas de secano. La zona presenta una geomorfología de glacis, formado por materiales detríticos de naturaleza esquistosa procedentes de la Sierra de Baza, siendo frecuente las intrusiones de carbonatos. Los suelos presentan una textura limo-arenosa y han sido alterados históricamente por la agricultura. La población de K. ceratoides se hace más densa y madura cuanto mayores son los taludes, por lo que creemos que la explicación de lo reducido de su área de ocupación se debe a que son escasos los taludes con Aspecto de la población descubierta de Krascheninnikovia ceratoides en Granada. (J. del Río).un tamaño suficiente para poder acoger a los grandes ejemplares y no sufrir daños por los aperos de labranza. La zona en la quese encuentra la población es precisamente la que presentan los mayores desniveles de los llanos del Marquesado
 
