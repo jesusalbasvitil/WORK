@@ -1,5 +1,6 @@
 ```markdown
 [Course on environmental interpretation for students and professionals](https://claude.ai/chat/bf73e55d-0387-3af9-b4eb-a14ae749833b)
+Claude Desktop (Windows)
 # Curso de Interpretación del Entorno
 
 **Duración de referencia:** 16 sesiones de 4 horas (64 h), en 6 módulos.
